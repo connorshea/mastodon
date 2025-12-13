@@ -2775,6 +2775,7 @@ __metadata:
     "@types/react-toggle": "npm:^4.0.3"
     "@types/redux-immutable": "npm:^4.0.3"
     "@types/requestidlecallback": "npm:^0.3.5"
+    "@typescript/native-preview": "npm:^7.0.0-dev.20251213.1"
     "@use-gesture/react": "npm:^10.3.1"
     "@vitejs/plugin-legacy": "npm:^7.2.1"
     "@vitejs/plugin-react": "npm:^5.0.0"
@@ -2831,7 +2832,7 @@ __metadata:
     msw: "npm:^2.12.1"
     msw-storybook-addon: "npm:^2.0.6"
     oxlint: "npm:^1.32.0"
-    oxlint-tsgolint: "npm:^0.8.6"
+    oxlint-tsgolint: "npm:^0.9.0"
     path-complete-extname: "npm:^1.0.0"
     playwright: "npm:^1.56.1"
     postcss-preset-env: "npm:^10.1.5"
@@ -3070,44 +3071,44 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oxlint-tsgolint/darwin-arm64@npm:0.8.6":
-  version: 0.8.6
-  resolution: "@oxlint-tsgolint/darwin-arm64@npm:0.8.6"
+"@oxlint-tsgolint/darwin-arm64@npm:0.9.0":
+  version: 0.9.0
+  resolution: "@oxlint-tsgolint/darwin-arm64@npm:0.9.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint-tsgolint/darwin-x64@npm:0.8.6":
-  version: 0.8.6
-  resolution: "@oxlint-tsgolint/darwin-x64@npm:0.8.6"
+"@oxlint-tsgolint/darwin-x64@npm:0.9.0":
+  version: 0.9.0
+  resolution: "@oxlint-tsgolint/darwin-x64@npm:0.9.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxlint-tsgolint/linux-arm64@npm:0.8.6":
-  version: 0.8.6
-  resolution: "@oxlint-tsgolint/linux-arm64@npm:0.8.6"
+"@oxlint-tsgolint/linux-arm64@npm:0.9.0":
+  version: 0.9.0
+  resolution: "@oxlint-tsgolint/linux-arm64@npm:0.9.0"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint-tsgolint/linux-x64@npm:0.8.6":
-  version: 0.8.6
-  resolution: "@oxlint-tsgolint/linux-x64@npm:0.8.6"
+"@oxlint-tsgolint/linux-x64@npm:0.9.0":
+  version: 0.9.0
+  resolution: "@oxlint-tsgolint/linux-x64@npm:0.9.0"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxlint-tsgolint/win32-arm64@npm:0.8.6":
-  version: 0.8.6
-  resolution: "@oxlint-tsgolint/win32-arm64@npm:0.8.6"
+"@oxlint-tsgolint/win32-arm64@npm:0.9.0":
+  version: 0.9.0
+  resolution: "@oxlint-tsgolint/win32-arm64@npm:0.9.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint-tsgolint/win32-x64@npm:0.8.6":
-  version: 0.8.6
-  resolution: "@oxlint-tsgolint/win32-x64@npm:0.8.6"
+"@oxlint-tsgolint/win32-x64@npm:0.9.0":
+  version: 0.9.0
+  resolution: "@oxlint-tsgolint/win32-x64@npm:0.9.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -4748,6 +4749,87 @@ __metadata:
     "@typescript-eslint/types": "npm:8.48.1"
     eslint-visitor-keys: "npm:^4.2.1"
   checksum: 10c0/ecf4078ce63c296dd340672b516f42bf452534c75af7e7d6c1a3f32b143ff184cb3a4071d7429a9f870371ff9091a790acce28b85ce3c450bfc60554c79d43ca
+  languageName: node
+  linkType: hard
+
+"@typescript/native-preview-darwin-arm64@npm:7.0.0-dev.20251213.1":
+  version: 7.0.0-dev.20251213.1
+  resolution: "@typescript/native-preview-darwin-arm64@npm:7.0.0-dev.20251213.1"
+  conditions: os=darwin & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/native-preview-darwin-x64@npm:7.0.0-dev.20251213.1":
+  version: 7.0.0-dev.20251213.1
+  resolution: "@typescript/native-preview-darwin-x64@npm:7.0.0-dev.20251213.1"
+  conditions: os=darwin & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/native-preview-linux-arm64@npm:7.0.0-dev.20251213.1":
+  version: 7.0.0-dev.20251213.1
+  resolution: "@typescript/native-preview-linux-arm64@npm:7.0.0-dev.20251213.1"
+  conditions: os=linux & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/native-preview-linux-arm@npm:7.0.0-dev.20251213.1":
+  version: 7.0.0-dev.20251213.1
+  resolution: "@typescript/native-preview-linux-arm@npm:7.0.0-dev.20251213.1"
+  conditions: os=linux & cpu=arm
+  languageName: node
+  linkType: hard
+
+"@typescript/native-preview-linux-x64@npm:7.0.0-dev.20251213.1":
+  version: 7.0.0-dev.20251213.1
+  resolution: "@typescript/native-preview-linux-x64@npm:7.0.0-dev.20251213.1"
+  conditions: os=linux & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/native-preview-win32-arm64@npm:7.0.0-dev.20251213.1":
+  version: 7.0.0-dev.20251213.1
+  resolution: "@typescript/native-preview-win32-arm64@npm:7.0.0-dev.20251213.1"
+  conditions: os=win32 & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/native-preview-win32-x64@npm:7.0.0-dev.20251213.1":
+  version: 7.0.0-dev.20251213.1
+  resolution: "@typescript/native-preview-win32-x64@npm:7.0.0-dev.20251213.1"
+  conditions: os=win32 & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/native-preview@npm:^7.0.0-dev.20251213.1":
+  version: 7.0.0-dev.20251213.1
+  resolution: "@typescript/native-preview@npm:7.0.0-dev.20251213.1"
+  dependencies:
+    "@typescript/native-preview-darwin-arm64": "npm:7.0.0-dev.20251213.1"
+    "@typescript/native-preview-darwin-x64": "npm:7.0.0-dev.20251213.1"
+    "@typescript/native-preview-linux-arm": "npm:7.0.0-dev.20251213.1"
+    "@typescript/native-preview-linux-arm64": "npm:7.0.0-dev.20251213.1"
+    "@typescript/native-preview-linux-x64": "npm:7.0.0-dev.20251213.1"
+    "@typescript/native-preview-win32-arm64": "npm:7.0.0-dev.20251213.1"
+    "@typescript/native-preview-win32-x64": "npm:7.0.0-dev.20251213.1"
+  dependenciesMeta:
+    "@typescript/native-preview-darwin-arm64":
+      optional: true
+    "@typescript/native-preview-darwin-x64":
+      optional: true
+    "@typescript/native-preview-linux-arm":
+      optional: true
+    "@typescript/native-preview-linux-arm64":
+      optional: true
+    "@typescript/native-preview-linux-x64":
+      optional: true
+    "@typescript/native-preview-win32-arm64":
+      optional: true
+    "@typescript/native-preview-win32-x64":
+      optional: true
+  bin:
+    tsgo: bin/tsgo.js
+  checksum: 10c0/f41819ab5ea3bc0a627ad000580855635c202e8051dc49252fbe70a430287421bf861a8391bb534251d37f0bb7f68e57f7c18ddf16825cada80a209208164b69
   languageName: node
   linkType: hard
 
@@ -10220,16 +10302,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oxlint-tsgolint@npm:^0.8.6":
-  version: 0.8.6
-  resolution: "oxlint-tsgolint@npm:0.8.6"
+"oxlint-tsgolint@npm:^0.9.0":
+  version: 0.9.0
+  resolution: "oxlint-tsgolint@npm:0.9.0"
   dependencies:
-    "@oxlint-tsgolint/darwin-arm64": "npm:0.8.6"
-    "@oxlint-tsgolint/darwin-x64": "npm:0.8.6"
-    "@oxlint-tsgolint/linux-arm64": "npm:0.8.6"
-    "@oxlint-tsgolint/linux-x64": "npm:0.8.6"
-    "@oxlint-tsgolint/win32-arm64": "npm:0.8.6"
-    "@oxlint-tsgolint/win32-x64": "npm:0.8.6"
+    "@oxlint-tsgolint/darwin-arm64": "npm:0.9.0"
+    "@oxlint-tsgolint/darwin-x64": "npm:0.9.0"
+    "@oxlint-tsgolint/linux-arm64": "npm:0.9.0"
+    "@oxlint-tsgolint/linux-x64": "npm:0.9.0"
+    "@oxlint-tsgolint/win32-arm64": "npm:0.9.0"
+    "@oxlint-tsgolint/win32-x64": "npm:0.9.0"
   dependenciesMeta:
     "@oxlint-tsgolint/darwin-arm64":
       optional: true
@@ -10245,7 +10327,7 @@ __metadata:
       optional: true
   bin:
     tsgolint: bin/tsgolint.js
-  checksum: 10c0/47613ec241c1ce2d516918ee733ffce083953c4fab8c6debdb32033e19213938b2f46f4c099ed5721ca0d6724189cf3368597afdef11f5a583ce31d9eb1cc388
+  checksum: 10c0/408a210ff7463fdec6dbea63e143e4ec62c5d319d8897e2c3784c67b9771d785de10819e36b7af0812c697f1f85c59f64997b021a9d261fdab98251a08026bfe
   languageName: node
   linkType: hard
 
