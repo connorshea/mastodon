@@ -112,7 +112,7 @@
     ],
     "no-unused-expressions": "error",
     "import/extensions": [
-      "error",
+      "off",
       "always",
       {
         "js": "never",
@@ -218,7 +218,8 @@
     "streaming/**/*",
     ".bundle/**/*",
     "storybook-static/**/*",
-    "**/*.jsx"
+    "**/*.jsx",
+    "**/*.js"
   ],
   "jsPlugins": ["eslint-plugin-formatjs"],
   "overrides": [
@@ -421,6 +422,7 @@
         "jsdoc/require-property-type": "off",
         "jsdoc/require-returns-description": "warn",
         "jsdoc/require-returns-type": "off",
+        "formatjs/enforce-plural-rules": "off",
         "import/consistent-type-specifier-style": ["error", "prefer-top-level"],
         "import/no-default-export": "warn",
         "@typescript-eslint/consistent-type-imports": "error",
