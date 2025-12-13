@@ -217,7 +217,8 @@
     "vendor/**/*",
     "streaming/**/*",
     ".bundle/**/*",
-    "storybook-static/**/*"
+    "storybook-static/**/*",
+    "**/*.jsx"
   ],
   "jsPlugins": ["eslint-plugin-formatjs"],
   "overrides": [
