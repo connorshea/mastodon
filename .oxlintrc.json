@@ -436,8 +436,7 @@
             "message": "Use typed hooks `useAppDispatch` and `useAppSelector` instead."
           }
         ]
-      },
-      "plugins": ["typescript"]
+      }
     },
     {
       "files": ["**/*.ts", "**/*.tsx"],
